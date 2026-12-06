@@ -39,11 +39,20 @@
     }
   }
 
-  var saved = 'en';
+  var requested = '';
   try {
-    saved = localStorage.getItem('exifguard-privacy-lang') || 'en';
+    requested = new URLSearchParams(window.location.search).get('lang') || '';
   } catch (error) {
-    // Use the browser language when storage is unavailable.
+    // URLSearchParams is available in current browsers; ignore if unavailable.
+  }
+
+  var saved = requested;
+  if (!content[saved]) {
+    try {
+      saved = localStorage.getItem('exifguard-privacy-lang') || 'en';
+    } catch (error) {
+      // Use the browser language when storage is unavailable.
+    }
   }
   if (!content[saved]) {
     var browserLang = navigator.language || 'en';
