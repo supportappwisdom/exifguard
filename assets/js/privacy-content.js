@@ -15,7 +15,7 @@ window.EXIFGUARD_PRIVACY = {
       },
       {
         "title": "Network and third-party services",
-        "body": "Media processing does not require an internet connection. Choosing a location on the map requests map tiles from OpenStreetMap and therefore uses the network. Online content, such as links you deliberately open, is provided by its respective service. This privacy policy can be read offline. Purchases, restores and related App Store services are handled by Apple under its privacy policy."
+        "body": "Media processing does not require an internet connection. Choosing a location on the map requests map tiles from OpenStreetMap and therefore uses the network. Online content, such as links you deliberately open, is provided by its respective service. This privacy policy is hosted online and can be opened in a browser. Purchases, restores and related App Store services are handled by Apple under its privacy policy."
       },
       {
         "title": "Feedback and contact",
@@ -55,7 +55,7 @@ window.EXIFGUARD_PRIVACY = {
       },
       {
         "title": "网络与第三方服务",
-        "body": "媒体处理不需要联网。地图选点会向 OpenStreetMap 请求地图瓦片，因此会产生网络访问；在线内容（如你主动打开的链接）由相应服务提供。App 内隐私政策可离线阅读。购买、恢复购买及 App Store 相关服务由 Apple 按其隐私政策处理。"
+        "body": "媒体处理不需要联网。地图选点会向 OpenStreetMap 请求地图瓦片，因此会产生网络访问；在线内容（如你主动打开的链接）由相应服务提供。本隐私政策在线托管，可在浏览器中打开。购买、恢复购买及 App Store 相关服务由 Apple 按其隐私政策处理。"
       },
       {
         "title": "反馈与联系",
@@ -95,7 +95,7 @@ window.EXIFGUARD_PRIVACY = {
       },
       {
         "title": "網路與第三方服務",
-        "body": "媒體處理不需要連網。地圖選點會向 OpenStreetMap 請求地圖圖磚，因此會產生網路存取；你主動開啟的線上內容由相應服務提供。本隱私政策可離線閱讀。購買、恢復購買與 App Store 相關服務由 Apple 依其隱私政策處理。"
+        "body": "媒體處理不需要連網。地圖選點會向 OpenStreetMap 請求地圖圖磚，因此會產生網路存取；你主動開啟的線上內容由相應服務提供。本隱私政策採線上託管，可在瀏覽器中開啟。購買、恢復購買與 App Store 相關服務由 Apple 依其隱私政策處理。"
       },
       {
         "title": "回饋與聯絡",
@@ -135,7 +135,7 @@ window.EXIFGUARD_PRIVACY = {
       },
       {
         "title": "Netzwerk und Drittanbieter",
-        "body": "Die Medienverarbeitung benötigt keine Internetverbindung. Bei der Ortsauswahl auf der Karte werden Kartenkacheln von OpenStreetMap angefordert, wodurch Netzwerkzugriff entsteht. Online-Inhalte, wie von dir bewusst geöffnete Links, werden vom jeweiligen Dienst bereitgestellt. Diese Datenschutzerklärung ist offline lesbar. Käufe, Wiederherstellungen und zugehörige App-Store-Dienste werden von Apple nach dessen Datenschutzrichtlinie behandelt."
+        "body": "Die Medienverarbeitung benötigt keine Internetverbindung. Bei der Ortsauswahl auf der Karte werden Kartenkacheln von OpenStreetMap angefordert, wodurch Netzwerkzugriff entsteht. Online-Inhalte, wie von dir bewusst geöffnete Links, werden vom jeweiligen Dienst bereitgestellt. Diese Datenschutzerklärung wird online bereitgestellt und kann im Browser geöffnet werden. Käufe, Wiederherstellungen und zugehörige App-Store-Dienste werden von Apple nach dessen Datenschutzrichtlinie behandelt."
       },
       {
         "title": "Feedback und Kontakt",
@@ -175,7 +175,7 @@ window.EXIFGUARD_PRIVACY = {
       },
       {
         "title": "ネットワークと第三者サービス",
-        "body": "メディア処理にインターネット接続は不要です。地図で位置を選択する際、OpenStreetMap から地図タイルを取得するためネットワーク通信が発生します。明示的に開いたリンクなどのオンラインコンテンツは、各サービスから提供されます。このプライバシーポリシーはオフラインで読めます。購入、復元、関連する App Store サービスは、Apple のプライバシーポリシーに従って処理されます。"
+        "body": "メディア処理にインターネット接続は不要です。地図で位置を選択する際、OpenStreetMap から地図タイルを取得するためネットワーク通信が発生します。明示的に開いたリンクなどのオンラインコンテンツは、各サービスから提供されます。このプライバシーポリシーはオンラインで公開され、ブラウザで開けます。購入、復元、関連する App Store サービスは、Apple のプライバシーポリシーに従って処理されます。"
       },
       {
         "title": "フィードバックと連絡先",
